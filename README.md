@@ -14,3 +14,43 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Biswajit Tripathy
+
+**Computer Science Engineering | AI & Machine Learning**
+
+*Built to think. Wired to win.*
+
+---
+
+## About Me
+
+I'm a B.Tech CSE student passionate about Artificial Intelligence, Machine Learning and building practical technology.
+
+Currently focused on strengthening my programming fundamentals and developing real-world projects.
+
+## Tech Stack
+
+- Python
+- C
+- Artificial Intelligence
+- Machine Learning
+- Problem Solving
+
+## Featured Projects
+
+### Google Playground — Interactive Game
+
+An interactive game created using Google's Playground.
+
+**[Explore the Project](https://playground.google/g/f7zZzD)**
+
+## Current Focus
+
+- Machine Learning Engineering
+- Python and Data Structures
+- AI-powered applications
+- Building practical projects
+
+---
+
+*Build. Learn. Execute.*
